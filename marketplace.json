@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "JARVIS Search V1",
+  "description": "Recherche universelle JARVIS : un moteur à fournisseurs et un panneau de recherche. Seul, il cherche dans les modules présents; avec JARVIS Documents, il ajoute les documents et la portée « Documents uniquement ».",
+  "category": "recherche",
+  "platforms": [
+    "web"
+  ],
+  "features": [
+    "Moteur universel à fournisseurs",
+    "Portée Tout JARVIS / Documents uniquement",
+    "Erreur et délai par source",
+    "Recherche sans accents, filtres, clavier",
+    "Fournisseur JARVIS Documents"
+  ],
+  "dependencies": [],
+  "permissions": [],
+  "license": "MIT",
+  "icon": "search",
+  "screenshots": [],
+  "version": "v1.0.0",
+  "owner": "Anakim"
+}

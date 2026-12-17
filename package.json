@@ -1,0 +1,9 @@
+{
+  "name": "jarvis-search",
+  "version": "1.0.0",
+  "description": "Recherche universelle JARVIS : un moteur à fournisseurs (personnes, CRM, tâches, documents…) et un panneau de recherche, sans dépendance obligatoire.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/" }
+}
